@@ -1,0 +1,123 @@
+# Yazi theme — Moonlit pastel (matches Sway / Noctalia palette)
+
+[[style]]
+fg = "#c0caf5"
+
+[[style.header]]
+fg = "#7dcfff"
+bold = true
+
+[[style.title]]
+fg = "#bb9af7"
+bold = true
+
+[[style.selected]]
+fg = "#7aa2f7"
+bg = "#2a2f45"
+bold = true
+
+[[style.hovered]]
+bg = "#1f2335"
+
+[[style.cwd]]
+fg = "#9ece6a"
+
+[[style.cursor]]
+fg = "#f7768e"
+
+[[style.error]]
+fg = "#f7768e"
+
+[[style.prompt]]
+fg = "#7dcfff"
+
+[[style.level_indicator]]
+fg = "#565f89"
+
+[[style.scrollbar]]
+bg = "#1a1b26"
+fg = "#565f89"
+
+[[style.pending]]
+fg = "#e0af68"
+
+[[style.progress]]
+bg = "#1f2335"
+fg = "#7aa2f7"
+
+[[style.input]]
+bg = "#2a2f45"
+fg = "#c0caf5"
+
+[[style.input_placeholder]]
+fg = "#565f89"
+
+[[style.date]]
+fg = "#bb9af7"
+
+[[style.symlink]]
+fg = "#9ece6a"
+
+[[style.directory]]
+fg = "#7dcfff"
+
+[[style.link]]
+fg = "#bb9af7"
+
+[[style.file]]
+fg = "#c0caf5"
+
+[[style.mime]]
+fg = "#c0caf5"
+
+[[style.size]]
+fg = "#565f89"
+
+[[style.permissions]]
+fg = "#e0af68"
+
+[[style.user]]
+fg = "#bb9af7"
+
+[[style.group]]
+fg = "#565f89"
+
+[[style.bindings.key]]
+fg = "#7aa2f7"
+bold = true
+
+[[style.bindings.desc]]
+fg = "#565f89"
+
+[[style.bindings.separator]]
+fg = "#565f89"
+
+[[style.pagination]]
+fg = "#565f89"
+
+[[style.manager.width]]
+fg = "#7aa2f7"
+
+[[style.manager.height]]
+fg = "#7dcfff"
+
+[[style.manager.size]]
+fg = "#e0af68"
+
+[[style.manager.time]]
+fg = "#bb9af7"
+
+[[style.manager.percent]]
+fg = "#9ece6a"
+
+[[style.manager.empty]]
+fg = "#1f2335"
+
+[[style.manager.cursor]]
+bg = "#2a2f45"
+fg = "#c0caf5"
+
+[[style.manager.selection]]
+bg = "#2a2f45"
+fg = "#7aa2f7"
+bold = true

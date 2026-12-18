@@ -1,0 +1,24 @@
+configuration {
+    modi: "drun,run,window,filebrowser";
+    show-icons: true;
+    display-drun: "  Apps";
+    display-run: "  Run";
+    display-window: "  Windows";
+    display-filebrowser: "  Files";
+    drun-display-format: "{name}";
+    window-format: "{w} · {c} · {t}";
+    font: "JetBrainsMono Nerd Font 12";
+    icon-theme: "Adwaita";
+    terminal: "foot";
+    matching: "fuzzy";
+    sort: true;
+    sorting-method: "fzf";
+    scroll-method: 0;
+    disable-history: false;
+    sidebar-mode: true;
+    hover-select: true;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+}
+
+@theme "moonlit"

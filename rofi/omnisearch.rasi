@@ -1,0 +1,18 @@
+/* Moonlit theme for rofi omnisearch (wider) */
+@import "moonlit"
+
+window {
+    width: 980px;
+}
+
+listview {
+    lines: 14;
+}
+
+entry {
+    placeholder: "Search anything… apps, files, commands, web";
+}
+
+element-icon {
+    size: 24px;
+}

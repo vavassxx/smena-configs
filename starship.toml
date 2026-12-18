@@ -1,0 +1,92 @@
+# Starship — минималистичный пастельный промпт (Moonlit-оттенки)
+# Ввод начинается на новой строке слева, как в caelestia.
+
+format = """
+$directory
+$git_branch$git_status
+$rust$nodejs$golang$python$elixir
+$cmd_duration
+$character
+"""
+
+# Пастельная палитра (используется в стилях модулей)
+# accent: #7aa2f7 (небесно-голубой)
+# lavender: #bb9af7 (лавандовый)
+# teal: #7dcfff (бирюзовый)
+# muted: #565f89 (приглушённый синий)
+# text: #c0caf5 (светлый)
+
+[directory]
+truncation_length = 3
+truncate_to_repo = false
+style = "#7aa2f7 bold"
+format = "[ $path ]($style)"
+
+[git_branch]
+symbol = " "
+style = "#bb9af7 bold"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+conflicted = "#f7768e"
+ahead = "#7dcfff"
+behind = "#7dcfff"
+diverged = "#f7768e"
+untracked = "#9ece6a"
+modified = "#e0af68"
+renamed = "#bb9af7"
+deleted = "#f7768e"
+staged = "#2ac3de"
+format = ' \[$all_status$ahead_behind\]($style) '
+
+# Каждый язык — отдельный модуль (показывается только в подходящей папке)
+# и отображает имя + версию автоматически
+
+[rust]
+style = "#f7768e bold"
+symbol = "🦀 "
+
+[nodejs]
+style = "#7dcfff bold"
+symbol = " "
+
+[go]
+style = "#5dc5f8 bold"
+symbol = " "
+
+[python]
+style = "#9ece6a bold"
+symbol = " "
+
+[elixir]
+style = "#bb9af7 bold"
+symbol = " "
+
+[character]
+success_symbol = "[❯](#7aa2f7) "
+error_symbol = "[❯](#f7768e) "
+vicmd_symbol = "[❮](#bb9af7) "
+disabled = false
+
+[cmd_duration]
+min_time = 500
+style = "#565f89"
+format = "took $duration "
+
+[time]
+disabled = false
+format = "[ $time ]($style)"
+style = "#565f89"
+
+[battery]
+disabled = false
+charging_symbol = "󰢜"
+discharging_symbol = "󰁿"
+full_symbol = "󰁹"
+unknown_symbol = "󰂑"
+empty_symbol = "󰂎"
+style = "#7aa2f7"
+format = "$symbol $percentage "
+
+[line_break]
+disabled = false

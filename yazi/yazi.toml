@@ -1,0 +1,29 @@
+# Yazi — основной конфиг
+
+[manager]
+# Показывать скрытые файлы (по умолчанию false)
+show_hidden = true
+# Показывать symlink цели
+follow_symlink = false
+# Подсветка текущей строки
+find_replace = true
+
+[ui]
+# Линия редактора (встроенный preview)
+line_numbers = true
+# Таб в пробелы
+tab_width = 8
+# Флаг "каждый файл в новой строке" при копировании
+# (оставляем по умолчанию)
+
+[preview]
+# Размытие/флаг для preview (не критично)
+code = true
+image = true
+video = true
+# Максимальный размер для preview (байт)
+max_size = 10_000_000
+
+[editor]
+# Редактор по умолчанию
+edit = "nvim"

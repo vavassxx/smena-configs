@@ -1,0 +1,31 @@
+# Noctalia configuration — session continues when locked
+# Work is never interrupted by the lock screen
+
+[idle]
+# Disable automatic idle lock / screen-off / suspend so work is never interrupted
+pre_action_fade_seconds = 0.0
+
+  [idle.behavior.lock]
+  enabled = false
+  timeout = 0.0
+  locked_timeout = 0.0
+
+  [idle.behavior.lock-and-suspend]
+  enabled = false
+  timeout = 0.0
+  locked_timeout = 0.0
+
+  [idle.behavior.screen-off]
+  enabled = false
+  timeout = 0.0
+  locked_timeout = 0.0
+
+[lockscreen]
+# Lock screen overlays without blurring or pausing the underlying desktop
+enabled = true
+blurred_desktop = false
+blur_intensity = 0.0
+tint_intensity = 0.0
+dnd = false
+lock_before_suspend = false
+grace_period_seconds = 0

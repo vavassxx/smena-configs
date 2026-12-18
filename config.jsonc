@@ -1,0 +1,68 @@
+// Fastfetch — минималистичный пастельный стиль (сжатый список)
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+    "modules": [
+        "title",
+        "separator",
+        "os",
+        "host",
+        "kernel",
+        "uptime",
+        "packages",
+        "shell",
+        "de",
+        "wm",
+        "wmtheme",
+        "terminal",
+        "memory",
+        "break",
+        "colors"
+    ],
+    "logo": {
+        "source": "auto",
+        "type": "auto"
+    },
+    "title": {
+        "separator": " "
+    },
+    "os": {
+        "format": "{name} {version}"
+    },
+    "host": {
+        "format": "{product}"
+    },
+    "kernel": {
+        "format": "{version}"
+    },
+    "uptime": {
+        "format": "{days}д {hours}ч {minutes}м",
+        "short_on_threshold": false
+    },
+    "packages": {
+        "format": "{name} ({version})",
+        "command": "pacman -Q | wc -l"
+    },
+    "shell": {
+        "format": "{name} {version}"
+    },
+    "de": {
+        "format": "{name} {version}"
+    },
+    "wm": {
+        "format": "{name}"
+    },
+    "wmtheme": {
+        "format": "{theme}"
+    },
+    "terminal": {
+        "format": "{name}"
+    },
+    "memory": {
+        "format": "{1} / {2} GiB ({3}%)"
+    },
+    "colors": {
+        "columns": 2,
+        "symbol": " ",
+        "gap": 2
+    }
+}

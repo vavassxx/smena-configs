@@ -1,0 +1,15 @@
+# Yazi — бинды клавиш (дополняют встроенные)
+
+[[manager]]
+# Открыть в терминале (foot)
+open = [{ on = "t", run = "shell foot -e yazi %{pwd}", desc = "Open in terminal" }]
+# Перечитать директорию
+reload = [{ on = "R", run = "reload", desc = "Reload directory" }]
+
+[[manager]]
+# Закрыть yazi
+quit = [{ on = "q", run = "quit", desc = "Quit yazi" }]
+# Назад
+back = [{ on = "h", run = "leave", desc = "Go back" }]
+# Вперед
+forward = [{ on = "l", run = "enter", desc = "Enter" }]

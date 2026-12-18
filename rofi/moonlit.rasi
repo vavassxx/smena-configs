@@ -1,0 +1,140 @@
+/* Moonlit theme for rofi — matches Sway/Noctalia palette */
+
+* {
+    base:      #1a1b26f2;
+    surface:   #1f2335ff;
+    overlay:   #2a2f45ff;
+    muted:     #565f89ff;
+    subtle:    #7982a9ff;
+    text:      #c0caf5ff;
+    accent:    #7aa2f7ff;
+    lavender:  #bb9af7ff;
+    teal:      #7dcfffff;
+    green:     #9ece6aff;
+    red:       #f7768eff;
+
+    background-color: transparent;
+    text-color:       @text;
+    margin:  0;
+    padding: 0;
+    spacing: 0;
+}
+
+window {
+    location:         center;
+    width:            720px;
+    border:           2px;
+    border-color:     @accent;
+    border-radius:    16px;
+    background-color: @base;
+}
+
+mainbox {
+    padding: 20px;
+    spacing: 16px;
+}
+
+inputbar {
+    padding:          14px 16px;
+    spacing:          12px;
+    border-radius:    12px;
+    background-color: @surface;
+    children:         [ prompt, entry ];
+}
+
+prompt {
+    text-color: @teal;
+    font: "JetBrainsMono Nerd Font 13";
+}
+
+entry {
+    placeholder:       "Search apps, commands, windows…";
+    placeholder-color: @muted;
+    text-color:        @text;
+    cursor:            text;
+}
+
+message {
+    border-radius: 10px;
+    background-color: @surface;
+    padding: 10px 12px;
+}
+
+textbox {
+    text-color: @subtle;
+}
+
+listview {
+    lines:        10;
+    columns:      1;
+    fixed-height: false;
+    scrollbar:    false;
+    spacing:      6px;
+    cycle:        true;
+    dynamic:      true;
+}
+
+element {
+    padding:       10px 14px;
+    spacing:       12px;
+    border-radius: 10px;
+    cursor:        pointer;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color:       @text;
+}
+element normal.active {
+    text-color: @teal;
+}
+element normal.urgent {
+    text-color: @red;
+}
+
+element selected.normal {
+    background-color: @overlay;
+    text-color:       @text;
+    border:           0px 0px 0px 3px;
+    border-color:     @accent;
+}
+element selected.active {
+    background-color: @overlay;
+    text-color:       @teal;
+}
+element selected.urgent {
+    background-color: @red;
+    text-color:       @base;
+}
+
+element-icon {
+    size:             28px;
+    cursor:           inherit;
+    vertical-align:   0.5;
+}
+
+element-text {
+    text-color:       inherit;
+    cursor:           inherit;
+    vertical-align:   0.5;
+    highlight:        bold #7dcfff;
+}
+
+mode-switcher {
+    spacing: 8px;
+}
+
+button {
+    padding:          10px 14px;
+    border-radius:    10px;
+    background-color: @surface;
+    text-color:       @subtle;
+    cursor:           pointer;
+}
+
+button selected {
+    background-color: @overlay;
+    text-color:       @accent;
+    border:           0px 0px 2px 0px;
+    border-color:     @accent;
+}
